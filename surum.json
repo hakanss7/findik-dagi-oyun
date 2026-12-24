@@ -1,8 +1,8 @@
 {
- "surum": 8,
- "ad": "0.8",
- "not": "Fındık ezmesi fabrikası: makineleri ve bantları istediğin yere kur",
- "dosya": "guncelleme-8.pck",
- "boy": 10282816,
- "sha256": "a7d2b67cb9dfbed040b3682d5eadab3574464af36f9c30b6198dc94d879d686a"
+ "surum": 9,
+ "ad": "0.9",
+ "not": "Dağda gömülü eşyalar: küp, koli, kasa, radyo, semaver, traktör",
+ "dosya": "guncelleme-9.pck",
+ "boy": 17022816,
+ "sha256": "a25bf1bfb3dc74a3bd50bd16537b40e8a8e6a45d84309595b1e50019cc9339ea"
 }
