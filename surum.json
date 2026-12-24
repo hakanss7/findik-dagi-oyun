@@ -1,5 +1,8 @@
 {
- "surum": 2,
- "ad": "0.2",
- "not": "Dağdaki her fındık ayrı ayrı"
+ "surum": 3,
+ "ad": "0.3",
+ "not": "Yeşil alan her kırışta başka yerde",
+ "dosya": "guncelleme-3.pck",
+ "boy": 20428,
+ "sha256": "f48818f9d1ec2ee77693233e6c184e364bb5d7a726976960bdca2acc8bbcfb32"
 }
