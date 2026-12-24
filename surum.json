@@ -1,8 +1,8 @@
 {
- "surum": 3,
- "ad": "0.3",
- "not": "Yeşil alan her kırışta başka yerde",
- "dosya": "guncelleme-3.pck",
- "boy": 20428,
- "sha256": "f48818f9d1ec2ee77693233e6c184e364bb5d7a726976960bdca2acc8bbcfb32"
+ "surum": 4,
+ "ad": "0.4",
+ "not": "Tam crosshair'deki fındığı alma, yeni ayar ekranı",
+ "dosya": "guncelleme-4.pck",
+ "boy": 148196,
+ "sha256": "0c834569954074744a095f6ebc66850ad16744f9474e286c86c8391aa2e49aa9"
 }
