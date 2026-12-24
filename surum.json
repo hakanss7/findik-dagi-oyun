@@ -1,8 +1,8 @@
 {
- "surum": 9,
- "ad": "0.9",
- "not": "Dağda gömülü eşyalar: küp, koli, kasa, radyo, semaver, traktör",
- "dosya": "guncelleme-9.pck",
- "boy": 17022816,
- "sha256": "a25bf1bfb3dc74a3bd50bd16537b40e8a8e6a45d84309595b1e50019cc9339ea"
+ "surum": 10,
+ "ad": "0.10",
+ "not": "Arkadaş şakaları ve karakter giydirme",
+ "dosya": "guncelleme-10.pck",
+ "boy": 30139412,
+ "sha256": "e3bc03ac2c07e167b550bec36c56bd8c2faf0aae4a30ce0bf42526bdc8e7432e"
 }
