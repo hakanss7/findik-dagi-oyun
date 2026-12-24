@@ -1,8 +1,8 @@
 {
- "surum": 4,
- "ad": "0.4",
- "not": "Tam crosshair'deki fındığı alma, yeni ayar ekranı",
- "dosya": "guncelleme-4.pck",
- "boy": 148196,
- "sha256": "0c834569954074744a095f6ebc66850ad16744f9474e286c86c8391aa2e49aa9"
+ "surum": 5,
+ "ad": "0.5",
+ "not": "Fındıklar gerçek fizikle yuvarlanıyor",
+ "dosya": "guncelleme-5.pck",
+ "boy": 165468,
+ "sha256": "e1e4cef0002b851d0d2a99f072274292d4e99b08dc3c4e50bc5c708bf0bc6d86"
 }
