@@ -1,8 +1,8 @@
 {
- "surum": 13,
- "ad": "0.12",
- "not": "Yardımcı sincaplar",
- "dosya": "guncelleme-13.pck",
- "boy": 37653980,
- "sha256": "d79a2e104c850bc3da5347eda6dd44d4e43293ac39c9b493a2364b37e0c02f1c"
+ "surum": 14,
+ "ad": "0.12.1",
+ "not": "Ses ayarları %1'lik adımlarla",
+ "dosya": "guncelleme-14.pck",
+ "boy": 37654156,
+ "sha256": "323940406c179618f1cdbb713724d95aff72cf45355d1e0c3b42ebdff0380823"
 }
