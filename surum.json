@@ -1,8 +1,8 @@
 {
- "surum": 12,
- "ad": "0.11",
- "not": "Traktör, römork ve kepçe",
- "dosya": "guncelleme-12.pck",
- "boy": 33522868,
- "sha256": "c8d2cc3bc2ad8626d835f55fbb010c30928bbffa3d0b9125c2ee844054baf7a7"
+ "surum": 13,
+ "ad": "0.12",
+ "not": "Yardımcı sincaplar",
+ "dosya": "guncelleme-13.pck",
+ "boy": 37653980,
+ "sha256": "d79a2e104c850bc3da5347eda6dd44d4e43293ac39c9b493a2364b37e0c02f1c"
 }
