@@ -1,8 +1,8 @@
 {
- "surum": 17,
- "ad": "0.12.4",
- "not": "Daha çok makine kurabilirsin: 10 kırma makinesi, 5 fırın, 5 ezme değirmeni, 5 kavanozlama. Kasadan, küpten ve koliden çıkan para artık ekranda büyük yazıyor. Deneme sürümü yazıları kalktı.",
- "dosya": "guncelleme-17.pck",
- "boy": 37637920,
- "sha256": "1743bc7f3909a3eaae6b8cdd02d1644effc2f7382fe564b31fc24e5483269cbc"
+ "surum": 18,
+ "ad": "0.12.5",
+ "not": "Bant artık elinle çizdiğin yoldan gidiyor: basılı tutup gezdir, geçtiğin karelere döşensin. Dağdan açtığın yere de bant koyabilirsin.",
+ "dosya": "guncelleme-18.pck",
+ "boy": 37642608,
+ "sha256": "c7da0318ee7e909ef4a17b2b7b08290a21713ecf70837209bce59fbc80276a96"
 }
