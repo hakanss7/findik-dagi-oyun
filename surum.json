@@ -1,8 +1,8 @@
 {
- "surum": 15,
- "ad": "0.12.2",
- "not": "Yeşil alanın boyu her kırışta değişiyor, kasanın ekranı boşaldı",
- "dosya": "guncelleme-15.pck",
- "boy": 37633244,
- "sha256": "41d0d4faf6d0d029a33c1214b2ff676f7b52ea08b997f8f53e61da0151797a7e"
+ "surum": 16,
+ "ad": "0.12.3",
+ "not": "Yürürken ve araç sürerken bulanıklaşan görüntü düzeldi. Kütüğe dağ tarafından oturunca ekran artık titremiyor. Kasaların ve kütüğün üstünden zıplayıp geçebilir, üstlerinde durabilirsin.",
+ "dosya": "guncelleme-16.pck",
+ "boy": 37637248,
+ "sha256": "778734ceff11aaadddca1c56d4ec8bbdbee5e32a6186cf4a4c511707ea2fb6b9"
 }
