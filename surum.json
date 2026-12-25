@@ -1,8 +1,8 @@
 {
- "surum": 16,
- "ad": "0.12.3",
- "not": "Yürürken ve araç sürerken bulanıklaşan görüntü düzeldi. Kütüğe dağ tarafından oturunca ekran artık titremiyor. Kasaların ve kütüğün üstünden zıplayıp geçebilir, üstlerinde durabilirsin.",
- "dosya": "guncelleme-16.pck",
- "boy": 37637248,
- "sha256": "778734ceff11aaadddca1c56d4ec8bbdbee5e32a6186cf4a4c511707ea2fb6b9"
+ "surum": 17,
+ "ad": "0.12.4",
+ "not": "Daha çok makine kurabilirsin: 10 kırma makinesi, 5 fırın, 5 ezme değirmeni, 5 kavanozlama. Kasadan, küpten ve koliden çıkan para artık ekranda büyük yazıyor. Deneme sürümü yazıları kalktı.",
+ "dosya": "guncelleme-17.pck",
+ "boy": 37637920,
+ "sha256": "1743bc7f3909a3eaae6b8cdd02d1644effc2f7382fe564b31fc24e5483269cbc"
 }
